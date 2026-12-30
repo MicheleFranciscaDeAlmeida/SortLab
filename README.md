@@ -79,3 +79,13 @@ Projeto desenvolvido para praticar estruturas de dados, algoritmos de ordenaçã
 ---
 
 **SortLab** — Não basta fazer funcionar. É preciso entender o custo computacional da solução.
+
+## 📊 Métricas de operações
+
+A contagem de operações considera as particularidades de cada implementação:
+
+- **Bubble Sort:** contabiliza trocas entre elementos.
+- **Insertion Sort:** contabiliza deslocamentos de elementos durante a inserção.
+- **QuickSort:** contabiliza trocas realizadas durante o particionamento.
+
+Portanto, embora essas métricas ajudem a observar o comportamento dos algoritmos, elas não representam exatamente a mesma operação em todos os casos.
